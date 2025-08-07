@@ -31,7 +31,7 @@
   ],
   "license": "EPL-1.0 OR BSD-3-Clause",
   "devDependencies": {
-    "tmp": "0.0.31",
+    "tmp": "0.2.4",
     "superagent": "~3.3.1",
     "sinon": "~1.17.7",
     "supertest": "~2.0.1",
